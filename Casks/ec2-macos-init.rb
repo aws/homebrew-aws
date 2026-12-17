@@ -13,8 +13,8 @@
 # limitations under the License.
 
 cask "ec2-macos-init" do
-    version "1.5.17-2"
-    sha256 "2628b58faefba42cabc79298f0f71a2ad55a9d9babbc7def9936feeab867a31e"
+    version "1.5.18-2"
+    sha256 "36210f87268a73dc71666f6bac23935793ba629c7f57269323cf9b6db779172a"
 
     pkg_file = "ec2-macos-init-#{version}_universal.pkg"
 
